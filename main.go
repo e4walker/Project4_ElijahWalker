@@ -75,6 +75,7 @@ func createTables(database *sql.DB) {
 }
 
 func insertStates(database *sql.DB) {
+	count := 0
 	//allStates slice created with AI assistance
 	allStates := [][]string{
 		{"AL", "Alabama"}, {"AK", "Alaska"}, {"AZ", "Arizona"}, {"AR", "Arkansas"},
@@ -97,7 +98,9 @@ func insertStates(database *sql.DB) {
 		if _, err := database.Exec("INSERT OR IGNORE INTO states (code, name) VALUES (?, ?)", s[0], s[1]); err != nil {
 			log.Fatal(err)
 		}
+		count++
 	}
+	fmt.Println("Finished states:", count, "entries")
 }
 
 func insertSalary(database *sql.DB) {
