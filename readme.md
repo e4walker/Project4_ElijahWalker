@@ -14,3 +14,4 @@ Decisions/Analysis/Oddities:
 - Other decisions involved adding a rank number for each state's American Dream, as well as including a gray color value to handle the unavailable data (from the * fields in the database).
 - Previously I did not catch the odd # and * fields in the data when working on Project 4. This time I did, and ensured there were measures put in place so that these values do not interfere with the actual data being collected.
 - I used AI to assist throughout the project, and one thing it helped me greatly with was the "seed" feature in main.gp to allow the database to be populated by running "go run . -seed". This was a helpful way to ensure the database is not being repopulated each time I tried to run the program.
+- Because of its large size, the Data.db file is within a zip folder in the repository.
